@@ -4,9 +4,25 @@ Native macOS utilities built in Swift and SwiftUI. Every app is free, MIT licens
 
 **Browse the gallery with screenshots: [turhe123.github.io/mac-apps](https://turhe123.github.io/mac-apps/)**
 
+<!-- action-line -->
+⭐ If these are useful, [star the repo](https://github.com/turhe123/mac-apps) so others find them · [Request an app](https://github.com/turhe123/mac-apps/issues/new?template=request.yml) · [Report a problem](https://github.com/turhe123/mac-apps/issues/new?template=bug.yml) · [Tip on Ko-fi](https://ko-fi.com/leodavidai)
+
 **Also: [free, private web tools that run in your browser](https://turhe123.github.io/web-tools/)** — image, PDF, developer and text tools, nothing uploaded.
 
 > Download the `.zip` from each app's Releases page, unzip, and drag the app to Applications. The apps are not notarized yet, so on first launch right-click the app and choose **Open**.
+
+<!-- picks:start -->
+## Start here
+
+The six most downloaded and starred apps so far. The full catalog is below.
+
+|  |  |  |
+|---|---|---|
+| [<img src="https://turhe123.github.io/trackpad-gesture-map/screenshots/01-gestures.png" width="260" alt="TrackpadGestureMap Gestures settings with gesture-to-action mappings">](https://turhe123.github.io/trackpad-gesture-map/) | [<img src="https://turhe123.github.io/menu-bar-collapse/screenshots/01-menu.png" width="260" alt="MenuBarCollapse quick menu with How to Hide Icons submenu">](https://turhe123.github.io/menu-bar-collapse/) | [<img src="https://turhe123.github.io/display-layout-keeper/screenshots/01-menu.png" width="260" alt="DisplayLayoutKeeper menu bar menu">](https://turhe123.github.io/display-layout-keeper/) |
+| **[TrackpadGestureMap](https://turhe123.github.io/trackpad-gesture-map/)**<br>Map three and four finger trackpad swipes, taps and pinches to shortcuts, apps and actions, with per-app overrides. | **[MenuBarCollapse](https://turhe123.github.io/menu-bar-collapse/)**<br>A tiny divider that hides crowded menu bar icons behind a single click and re-hides them automatically. | **[DisplayLayoutKeeper](https://turhe123.github.io/display-layout-keeper/)**<br>Remembers where your windows sit for each monitor setup and restores them when displays change. |
+| [<img src="https://turhe123.github.io/launchd-lens/screenshots/01-editor.png" width="260" alt="LaunchdLens job editor with a weekday 9:00 calendar schedule">](https://turhe123.github.io/launchd-lens/) | [<img src="https://turhe123.github.io/edge-drop-shelf/screenshots/01-shelf.png" width="260" alt="EdgeDropShelf floating shelf panel with seven parked items">](https://turhe123.github.io/edge-drop-shelf/) | [<img src="https://turhe123.github.io/pdf-shrink-drop/screenshots/01-shrunk-results.png" width="260" alt="PdfShrinkDrop main window listing four compressed PDFs with before and after sizes">](https://turhe123.github.io/pdf-shrink-drop/) |
+| **[LaunchdLens](https://turhe123.github.io/launchd-lens/)**<br>Browse, create and schedule launchd jobs with a friendly editor instead of hand-writing property list files. | **[EdgeDropShelf](https://turhe123.github.io/edge-drop-shelf/)**<br>A temporary drag and drop shelf that floats at the screen edge and holds files while you move between apps. | **[PdfShrinkDrop](https://turhe123.github.io/pdf-shrink-drop/)**<br>Drop big PDFs onto the window or Dock icon and get smaller copies with a size preset and before and after sizes. |
+<!-- picks:end -->
 
 ## Contents
 
@@ -49,7 +65,7 @@ Small tools that live in the menu bar and fix one everyday annoyance.
 
 ## Clipboard
 
-Twelve takes on clipboard history, from keyboard-first popups to a privacy vault.
+Takes on clipboard history, from keyboard-first popups to a privacy vault.
 
 | | App | What it does | Free alternative to | Links |
 |---|---|---|---|---|
@@ -141,7 +157,7 @@ Trackpad gestures, keys and input remapping.
 
 ## Text & Input
 
-Text & Input utilities.
+Keyboard and mouse remapping, a cleaning lock and a text tidier.
 
 | | App | What it does | Free alternative to | Links |
 |---|---|---|---|---|
@@ -152,7 +168,7 @@ Text & Input utilities.
 
 ## Screen & OCR
 
-Screen & OCR utilities.
+Color picking, measuring, GIF recording, long screenshots and reading text and codes on screen.
 
 | | App | What it does | Free alternative to | Links |
 |---|---|---|---|---|
@@ -165,7 +181,7 @@ Screen & OCR utilities.
 
 ## Focus & Productivity
 
-Focus & Productivity utilities.
+Dim distractions and see every shortcut of the app in front.
 
 | | App | What it does | Free alternative to | Links |
 |---|---|---|---|---|
@@ -174,7 +190,7 @@ Focus & Productivity utilities.
 
 ## Presentation & Cursor
 
-Presentation & Cursor utilities.
+Pointer spotlights, on-screen drawing, key overlays and a webcam bubble for demos.
 
 | | App | What it does | Free alternative to | Links |
 |---|---|---|---|---|
@@ -185,7 +201,7 @@ Presentation & Cursor utilities.
 
 ## Timers & Reminders
 
-Timers & Reminders utilities.
+Break timers, pomodoros, persistent reminders and world clocks in the menu bar.
 
 | | App | What it does | Free alternative to | Links |
 |---|---|---|---|---|
@@ -196,7 +212,7 @@ Timers & Reminders utilities.
 
 ## Files & Conversion
 
-Files & Conversion utilities.
+Convert, shrink, rename, de-duplicate and clean up files by drag and drop.
 
 | | App | What it does | Free alternative to | Links |
 |---|---|---|---|---|
@@ -212,7 +228,7 @@ Files & Conversion utilities.
 
 ## Battery & Power
 
-Battery & Power utilities.
+Battery health, charge alerts, accessory levels and keep-awake control.
 
 | | App | What it does | Free alternative to | Links |
 |---|---|---|---|---|
@@ -223,7 +239,7 @@ Battery & Power utilities.
 
 ## Developer & Network
 
-Developer & Network utilities.
+Developer converters, a network scanner and a launchd job editor.
 
 | | App | What it does | Free alternative to | Links |
 |---|---|---|---|---|
@@ -233,7 +249,7 @@ Developer & Network utilities.
 
 ## Display & Brightness
 
-Display & Brightness utilities.
+Resolution switching and extra brightness for your displays.
 
 | | App | What it does | Free alternative to | Links |
 |---|---|---|---|---|

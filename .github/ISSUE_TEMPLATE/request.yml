@@ -1,0 +1,19 @@
+name: Request an app
+description: Suggest a paid or ad-heavy Mac app you would like a free, open-source alternative to
+title: "Request: "
+labels: ["request"]
+body:
+  - type: input
+    id: replaces
+    attributes:
+      label: What should it replace?
+      description: Name of the paid or ad-supported product, with a link if you have one.
+    validations:
+      required: true
+  - type: textarea
+    id: job
+    attributes:
+      label: The one job it must do
+      description: Describe the main thing you use it for. Small, single-purpose tools are the ones that get built.
+    validations:
+      required: true
