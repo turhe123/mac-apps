@@ -187,6 +187,7 @@ Dim distractions and see every shortcut of the app in front.
 |---|---|---|---|---|
 | <img src="https://raw.githubusercontent.com/turhe123/focus-window-dimmer/main/docs/assets/icon.png" width="28" alt=""> | **[FocusWindowDimmer](https://github.com/turhe123/focus-window-dimmer)** | Dim everything behind the active window so your eyes and attention stay on the one thing you are working on. | HazeOver | [Website](https://turhe123.github.io/focus-window-dimmer/) · [Download](https://github.com/turhe123/focus-window-dimmer/releases/latest/download/FocusWindowDimmer-macOS.zip) |
 | <img src="https://raw.githubusercontent.com/turhe123/shortcut-peek-overlay/main/docs/assets/icon.png" width="28" alt=""> | **[ShortcutPeekOverlay](https://github.com/turhe123/shortcut-peek-overlay)** | Hold Command for a moment and see every menu shortcut of the frontmost app in a searchable overlay. | KeyCue | [Website](https://turhe123.github.io/shortcut-peek-overlay/) · [Download](https://github.com/turhe123/shortcut-peek-overlay/releases/latest/download/ShortcutPeekOverlay-macOS.zip) |
+| - | ReMynd | Local photographic memory for your Mac and your AI agents. | Freemium | [remyndai.com](https://remyndai.com) |
 
 ## Presentation & Cursor
 
